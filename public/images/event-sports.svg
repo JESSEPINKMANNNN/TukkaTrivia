@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sports trivia night poster">
+  <rect width="800" height="600" fill="#0E0E0D"/>
+  <!-- Diagonal bold stripes -->
+  <polygon points="0,0 320,0 120,600 0,600" fill="#FF5A1F"/>
+  <polygon points="660,0 800,0 800,600 460,600" fill="#FFC700"/>
+  <!-- Bold trophy cup -->
+  <g transform="translate(400 305)">
+    <path d="M-110 -150 H110 V-50 C110 25 60 72 0 72 C-60 72 -110 25 -110 -50 Z" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="8"/>
+    <path d="M-110 -115 H-148 C-170 -115 -170 -35 -106 -20" fill="none" stroke="#F7F1E3" stroke-width="14" stroke-linecap="round"/>
+    <path d="M110 -115 H148 C170 -115 170 -35 106 -20" fill="none" stroke="#F7F1E3" stroke-width="14" stroke-linecap="round"/>
+    <rect x="-26" y="70" width="52" height="58" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="6"/>
+    <rect x="-82" y="128" width="164" height="36" rx="8" fill="#0B0B0A" stroke="#F7F1E3" stroke-width="5"/>
+    <text x="0" y="-12" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="88" fill="#FF5A1F">#1</text>
+  </g>
+</svg>

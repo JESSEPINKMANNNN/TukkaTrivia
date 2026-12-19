@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Fandom and fantasy trivia night poster">
+  <rect width="800" height="600" fill="#0B0B0A"/>
+  <circle cx="400" cy="300" r="230" fill="#FFC700" fill-opacity="0.12"/>
+  <circle cx="400" cy="300" r="165" fill="none" stroke="#FFC700" stroke-width="4" stroke-dasharray="10 12" stroke-opacity="0.6"/>
+  <!-- Bold lightning bolt -->
+  <polygon points="445,85 280,320 390,320 345,515 535,260 415,260" fill="#FFC700" stroke="#F7F1E3" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Sparkle stars -->
+  <g fill="#FF5A1F">
+    <polygon points="180,150 192,182 224,194 192,206 180,238 168,206 136,194 168,182"/>
+    <polygon points="620,380 630,406 656,416 630,426 620,452 610,426 584,416 610,406"/>
+  </g>
+  <g fill="#F7F1E3">
+    <polygon points="605,130 612,148 630,155 612,162 605,180 598,162 580,155 598,148"/>
+    <circle cx="215" cy="445" r="9"/>
+    <circle cx="670" cy="255" r="7"/>
+    <circle cx="145" cy="320" r="6"/>
+  </g>
+  <text x="48" y="556" font-family="Arial Black, sans-serif" font-size="22" fill="#F7F1E3" fill-opacity="0.7" letter-spacing="4">FANDOM SPECIAL</text>
+</svg>

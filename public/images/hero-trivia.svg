@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="TukkaTrivia cafe trivia night illustration">
+  <defs>
+    <radialGradient id="glowA" cx="72%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#FFC700" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.5" fill="#F7F1E3" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#0B0B0A"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#glowA)"/>
+  <!-- Hanging warm cafe pendant lamps -->
+  <line x1="1120" y1="0" x2="1120" y2="170" stroke="#F7F1E3" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M1070 190 Q1120 140 1170 190 Z" fill="#FFC700"/>
+  <circle cx="1120" cy="200" r="18" fill="#F7F1E3"/>
+  <path d="M1070 190 L910 760 L1330 760 L1170 190 Z" fill="#FFC700" fill-opacity="0.09"/>
+  <line x1="1380" y1="0" x2="1380" y2="130" stroke="#F7F1E3" stroke-opacity="0.3" stroke-width="2.5"/>
+  <path d="M1345 148 Q1380 110 1415 148 Z" fill="#FF5A1F"/>
+  <!-- Giant bold editorial question mark & starburst -->
+  <g transform="translate(1150 450)">
+    <polygon points="0,-240 28,-95 160,-180 75,-55 230,-30 85,35 190,150 40,85 15,240 -35,90 -170,175 -75,45 -225,15 -80,-40 -180,-165 -35,-85" fill="#FFC700" fill-opacity="0.16"/>
+    <circle r="195" fill="none" stroke="#FFC700" stroke-width="3" stroke-dasharray="12 12" stroke-opacity="0.45"/>
+    <text x="0" y="95" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="310" font-weight="900" fill="#FFC700" transform="rotate(-10)">?</text>
+  </g>
+  <!-- Tilted cream trivia card -->
+  <g transform="translate(990 540) rotate(8)">
+    <rect x="-12" y="-12" width="320" height="205" rx="14" fill="#0B0B0A" fill-opacity="0.55"/>
+    <rect width="320" height="205" rx="14" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="4"/>
+    <rect width="320" height="44" rx="10" fill="#FF5A1F"/>
+    <text x="24" y="29" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="#F7F1E3" letter-spacing="2">ROUND 04 · WILDCARD</text>
+    <rect x="24" y="70" width="210" height="14" rx="7" fill="#0B0B0A" fill-opacity="0.85"/>
+    <rect x="24" y="98" width="265" height="10" rx="5" fill="#0B0B0A" fill-opacity="0.22"/>
+    <rect x="24" y="122" width="180" height="10" rx="5" fill="#0B0B0A" fill-opacity="0.22"/>
+    <circle cx="268" cy="158" r="24" fill="#FFC700"/>
+    <text x="268" y="166" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="22" fill="#0B0B0A">✓</text>
+    <!-- Pencil -->
+    <g transform="translate(15 152) rotate(-7)">
+      <rect width="175" height="16" rx="3" fill="#FFC700" stroke="#0B0B0A" stroke-width="2.5"/>
+      <polygon points="175,0 198,8 175,16" fill="#E8C99B" stroke="#0B0B0A" stroke-width="2"/>
+      <polygon points="190,5 198,8 190,11" fill="#0B0B0A"/>
+      <rect x="-18" y="0" width="18" height="16" rx="2" fill="#FF5A1F" stroke="#0B0B0A" stroke-width="2.5"/>
+    </g>
+  </g>
+  <!-- Steaming coffee cup silhouette -->
+  <g transform="translate(1355 565)">
+    <ellipse cx="62" cy="118" rx="74" ry="16" fill="#F7F1E3" fill-opacity="0.16"/>
+    <path d="M12 30 H112 V88 C112 110 88 122 62 122 C36 122 12 110 12 88 Z" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="4"/>
+    <path d="M112 46 H128 C142 46 142 84 128 84 H112" fill="none" stroke="#F7F1E3" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 8 Q32 -12 46 -26" fill="none" stroke="#FFC700" stroke-width="5" stroke-linecap="round"/>
+    <path d="M64 4 Q56 -16 70 -34" fill="none" stroke="#FF5A1F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M88 10 Q80 -8 94 -22" fill="none" stroke="#FFC700" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

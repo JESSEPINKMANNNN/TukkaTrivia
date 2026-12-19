@@ -1,0 +1,230 @@
+PRD: TukkaTrivia Website
+Status: Draft v1
+Date: December 16, 2026
+Working brand name: TukkaTrivia (tukka = a lucky guess, in everyday Urdu/Punjabi)
+Market: Lahore, Pakistan
+Currency / timezone: PKR / Asia/Karachi
+1. Overview
+A website for TukkaTrivia, a Lahore-based trivia and social entertainment company. The company partners with cafes, restaurants and social venues to host recurring trivia nights, and also runs private trivia events for companies, universities and groups. The model is inspired by Trivia Mafia (a Minneapolis bar and brewery trivia operation whose site centers on a trivia locator, themed nights, private events, merch and a newsletter), adapted for Lahore with its own brand, content and local workflows.
+The site has to do three jobs at once: help players find and register for a night, help cafe owners become partners, and help groups book private events. It should feel like an established entertainment brand and community, not a startup landing page.
+2. Problem and Opportunity
+•For players: Lahore’s young adults (students, young professionals, friend groups) have few interesting, social, low-cost evening options beyond eating out. There is no go-to place to discover organized trivia.
+•For cafes: Venues want more footfall on quiet evenings and recurring reasons for people to visit, but lack the time and expertise to run events.
+•For the business: Cafe partners are the supply side of the model, and players are the demand side. The website is the main acquisition and conversion channel for both.
+3. Goals and Non-Goals
+Goals
+1.Let a visitor find an upcoming trivia night and register in under two minutes on a phone.
+2.Convert cafe owners into partnership inquiries with a persuasive, dedicated B2B page.
+3.Capture private event inquiries from companies, societies and groups.
+4.Build a visible community (leaderboard, winners, photos) that encourages repeat attendance.
+5.Let non-technical staff manage events, registrations and inquiries without developer help.
+Non-Goals (initial launch)
+•Online payment processing. Payments are handled manually (see Section 8.4); no fake payment UI.
+•A native mobile app.
+•Live in-game answer submission (Trivia Mafia has a separate play app; out of scope here).
+•E-commerce / merchandise store.
+•Multi-language support (English first; Urdu can be a later phase).
+4. Target Users
+Primary: Players. University students and young professionals in Lahore, aged roughly 18–35, who go out in groups. Mobile-first, active on Instagram, TikTok and WhatsApp. They decide quickly based on theme, price, location and who else is going.
+Secondary: Cafe and restaurant owners/managers. They care about footfall, food and beverage revenue on slow nights, social media exposure, and low operational burden. They are reached largely via Instagram and WhatsApp and will want to talk to a person.
+Tertiary: Private event buyers. HR and admin teams, university society heads, and individuals planning birthdays or parties. They need a fast way to describe an event and get a quote.
+Internal: Admin staff. Small non-technical team who create events, confirm registrations manually via WhatsApp, and follow up on inquiries.
+5. Success Metrics
+Targets are proposals to be confirmed with the business owner.
+•Registration conversion: at least 8% of event-detail-page visitors submit a registration.
+•Time to register: median under 90 seconds on mobile.
+•Partner pipeline: a target number of cafe inquiries per month (to be set, e.g. 10 in the first 3 months).
+•Private event inquiries: a target per month (to be set).
+•Repeat attendance: share of registrants who register for a second event within 60 days.
+•Performance: Lighthouse mobile score of 90+ for Performance, Accessibility and SEO on key pages.
+•Admin efficiency: a new event can be created and published in under 5 minutes.
+6. Scope and Phasing
+Phase 1 (MVP launch)
+•Global design system and brand identity
+•Homepage
+•Events listing page with search and filters
+•Event detail page with registration form
+•Cafe partnership page and inquiry form
+•Private events page and inquiry form
+•About page
+•Admin dashboard: events, registrations (view and export), partnership inquiries, private event inquiries
+•WhatsApp integration, SEO basics, analytics
+Phase 2
+•Community and leaderboard page with real data, plus admin score management
+•Team profiles and returning-player accounts
+•Email/WhatsApp reminders for registered events
+•Newsletter signup (a daily or weekly trivia email, as a retention tool)
+Later
+•Online payments through a Pakistan-supported gateway
+•Urdu language version
+•Venue-specific pages and a public “where to play” map
+•Gift vouchers and merchandise
+7. Information Architecture
+•Home
+•Events (listing) → Event detail → Registration
+•Partner With Us (cafe B2B page + inquiry form)
+•Private Events (page + inquiry form)
+•Community (leaderboard, winners, photos)
+•About
+•Contact (WhatsApp, email, Instagram, TikTok)
+•Legal: Privacy Policy, Terms
+•Admin (protected, not linked in public navigation)
+Primary navigation: Events, Partner With Us, Private Events, Community, About, plus a persistent WhatsApp button.
+8. Functional Requirements
+8.1 Homepage
+Sections in order:
+1.Hero. Headline (draft): “GOOD FRIENDS. GREAT QUESTIONS. UNFORGETTABLE NIGHTS.” Supporting copy about discovering trivia nights at cafes across Lahore. Primary CTA: FIND A TRIVIA NIGHT. Secondary CTA: PARTNER WITH US. Full-bleed editorial photo or video background.
+2.Upcoming events. Event cards with title/theme, venue, area, date and time, price in PKR, seats remaining, image and a View Details button. Filters for location (Gulberg, DHA, Johar Town, etc.), date and category.
+3.How it works. Three steps: Find your night, Bring your team, Play and win.
+4.Trivia categories. General Knowledge, Music and Pop Culture, Movies and TV, Sports, Pakistani Culture, Harry Potter and fandom trivia, special themed events.
+5.Community. Past-event photos, winning teams, monthly leaderboard snapshot, social feed links. Demo content must be labeled.
+6.Cafe partnership teaser. Headline: “YOUR CAFE. OUR TRIVIA. EVERYONE WINS.” Short explanation of who does what. CTA: BECOME A PARTNER.
+7.Private events teaser. Corporate team-building, university societies, birthdays, private parties, brand activations. CTA: BOOK A PRIVATE EVENT.
+8.Footer. About, Events, Partner, Private Events, Contact, Instagram, TikTok, WhatsApp, Privacy Policy, Terms.
+Sections must not all use the same card pattern; layouts should vary (see Section 9).
+8.2 Events Page
+•Responsive grid of upcoming events
+•Text search
+•Filters: location/area, date (or date range), category
+•Availability indicator on each card (e.g. “12 spots left”, “Almost full”, “Sold out”)
+•Sorted by date by default; past events excluded from the main grid
+•Empty state when no events match filters
+•Each card links to its own event detail page
+8.3 Event Detail Page
+Each event has a unique, SEO-friendly URL and includes:
+•Title, hero image, description, trivia theme
+•Venue name, address and embedded Google Map
+•Date and start time (shown in Asia/Karachi)
+•Ticket price in PKR, team size limits, spots remaining
+•Registration CTA
+•FAQs and cancellation policy
+8.4 Registration Flow
+Fields:
+•Full name (required)
+•Email (required, validated)
+•WhatsApp number (required, validated for Pakistani format, e.g. +92 3XX XXXXXXX)
+•Registration type: individual or team
+•Team name (required if team)
+•Number of participants (validated against event team size and remaining spots)
+Behavior:
+•Registration is saved to the database with status Pending.
+•User sees a confirmation screen explaining that the team will confirm via WhatsApp, with payment instructions handled manually (e.g. bank transfer or mobile wallet details sent by admin).
+•Admin updates status to Confirmed, Waitlisted or Cancelled.
+•Spots remaining are calculated from confirmed (and optionally pending) registrations; the rule should be configurable.
+•No fake or placeholder payment form anywhere on the site.
+•Basic spam protection (honeypot field or CAPTCHA) and rate limiting.
+8.5 Cafe Partnership Page
+This is the most important B2B page.
+•Headline: “MAKE YOUR CAFE THE PLACE TO BE.”
+•Supporting copy: “We bring the questions, the energy, and the crowd. You bring the coffee, the food, and the space.”
+•Benefits: more footfall, busier quiet evenings, recurring events, social media exposure, community building, additional food and beverage sales
+•How partnerships work, what we provide (questions, hosting, promotion, event management), what the cafe provides (venue, hospitality)
+•Example event formats (weekly general trivia, themed nights, monthly finals)
+•Partnership FAQs
+•Testimonials section: hidden until real testimonials exist
+•Inquiry form: cafe name, contact person, email, WhatsApp, cafe location, Instagram profile, venue capacity, additional information
+•CTA: LET’S WORK TOGETHER
+•Submissions are stored in the database and appear in the admin dashboard; admin can optionally be notified by email.
+8.6 Private Events Page
+•Audiences: companies, universities, organizations, birthdays, private groups
+•What is included and example formats
+•Inquiry form: name, organization, email, WhatsApp, event type, expected headcount, preferred date, location/venue, message
+•Submissions stored and managed in admin
+8.7 About Page
+•Brand story positioned as a movement to make socializing in Lahore more exciting
+•Themes: bringing people together, memorable experiences, a trivia-loving community, supporting local cafes and independent venues
+•Tone: conversational, energetic, witty, welcoming
+•Team section only with real people and photos supplied by the business
+8.8 Community and Leaderboard (Phase 2 for real data)
+•Top teams, monthly rankings, event winners, photo gallery, highlights from past events
+•For the initial design, use sample data and clearly label it “Demo content” until real results exist
+8.9 Admin Dashboard
+Protected area with authentication and role-based access (e.g. Admin and Staff roles).
+•Events: create, edit, delete (or archive); set date, time, venue, location, category, theme, ticket price, registration limit, team size; upload images; publish/unpublish
+•Registrations: view by event, filter by status, change status, add notes, export to CSV
+•Partnership inquiries: view, status (New, Contacted, In talks, Partnered, Declined), notes
+•Private event inquiries: same workflow as above
+•Leaderboard: enter and update scores per event and team
+•Venues: create and manage venue records reused across events
+•Simple, uncluttered UI designed for non-technical users
+•Confirmation prompts before destructive actions
+9. Design and Brand Requirements
+•Personality: bold, playful, witty; an entertainment brand with a community feel
+•Palette: black, warm cream, and vibrant yellow/orange accents
+•Typography: large, impactful headlines; strong visual hierarchy
+•Imagery: high-quality photography of friends playing trivia at cafes; placeholder imagery must be replaced with real event photos when available
+•Layout: modern, asymmetrical sections with generous whitespace; avoid generic corporate and SaaS-dashboard looks; avoid repeating identical card grids section after section
+•Motion: subtle animations, hover interactions, smooth scrolling and transitions; respect “reduce motion” user preferences
+•Brand originality: use Trivia Mafia only as a model for the business concept and structure. Do not copy its name, logo, illustrations, copy, or imagery.
+•Mobile-first: the primary experience is a phone browser; tablet and desktop layouts must be equally polished
+10. Non-Functional Requirements
+•Performance: fast loading on typical Pakistani mobile networks; optimized and lazy-loaded images; modern image formats
+•SEO: server-rendered pages, unique titles and meta descriptions, Open Graph images, structured data for events, sitemap and robots.txt
+•Accessibility: WCAG 2.1 AA target; keyboard navigation, sufficient contrast, alt text, visible focus states, labeled form fields
+•Responsiveness: works from small phones through large desktop screens
+•Security: secure admin authentication, role-based access, row-level security on the database, input validation and sanitization on both client and server, no secrets in source code, HTTPS only
+•Privacy: collect only necessary personal data; Privacy Policy and Terms linked in footer and at form submission points; defined data retention approach for registrations and inquiries
+•Reliability: clear loading, empty and error states on all data-driven views and forms
+•Maintainability: clean component architecture and a documented README for non-developer handover
+11. Technical Approach
+Proposed stack
+•Next.js (React) for the frontend and server rendering
+•Tailwind CSS for styling and the design system
+•Supabase for Postgres database and authentication
+•Supabase Storage for event image uploads
+•Vercel for hosting and deployment
+•Credentials in environment variables only
+Core data entities
+•Users: id, name, email, role (admin, staff, player), created at
+•Venues: id, name, area, address, map link or coordinates, capacity, Instagram, contact
+•Events: id, slug, title, theme, category, description, venue, start time (Asia/Karachi), price in PKR, capacity, team size min/max, image, status (draft, published, cancelled, past)
+•Registrations: id, event, name, email, WhatsApp, type (individual/team), team name, participant count, status, admin notes, created at
+•Teams: id, name, members or captain reference, created at
+•Leaderboards / scores: id, event, team, score, rank, month, demo flag
+•Partnership inquiries: id, cafe name, contact person, email, WhatsApp, location, Instagram, capacity, message, status, notes, created at
+•Private event inquiries: id, name, organization, email, WhatsApp, event type, headcount, preferred date, message, status, notes, created at
+Integrations
+•WhatsApp click-to-chat links with prefilled messages (floating button, event pages, confirmation screens)
+•Google Maps embeds on event pages
+•Analytics (e.g. Plausible or GA4) and Meta Pixel as optional additions
+•Transactional email for admin notifications (optional in MVP)
+12. Local and Business Considerations
+•All prices in PKR, formatted consistently (e.g. “Rs. 1,500”)
+•All times in Asia/Karachi (PKT, UTC+5)
+•Sample content references real Lahore areas (Gulberg, DHA, Johar Town, etc.) but not real venues unless partnerships exist
+•WhatsApp is a primary contact and confirmation channel, so it is prominent throughout
+•Demo content policy: do not invent real cafe partnerships, testimonials, event schedules or customer reviews. All placeholder content must be clearly labeled “Demo” and removed or replaced before launch.
+•The registration system stays deliberately simple at launch; manual confirmation keeps operations flexible
+13. Risks and Mitigations
+•Manual payment and confirmation does not scale. Mitigation: keep volume small at launch, track admin time, plan payment gateway integration for Phase 2.
+•Too few partner cafes at launch means an empty events page. Mitigation: seed a small number of real events before launch; make the partnership page the top marketing priority.
+•Weak or placeholder imagery undermines the premium feel. Mitigation: budget for a photo shoot at the first events; use illustrative design until then.
+•Spam submissions on public forms. Mitigation: honeypot, rate limiting, optional CAPTCHA.
+•Brand too close to Trivia Mafia. Mitigation: TukkaTrivia is already a distinct name; review the logo, copy and visual language before launch.
+•Personal data handling (names, emails, phone numbers). Mitigation: minimal collection, access limited by role, clear privacy policy.
+14. Milestones (proposed)
+1.Foundations: brand direction, design system, project setup, database schema
+2.Homepage and global components
+3.Events listing, event detail and registration, connected to the backend
+4.Cafe partnership and private events pages with forms
+5.Admin dashboard (events, registrations, inquiries)
+6.About page, SEO, accessibility and performance pass, QA
+7.Launch with real seed events; then Phase 2 (community, leaderboard, reminders)
+15. Assumptions
+•The brand name is TukkaTrivia; the logo and visual identity are not yet decided
+•The team will confirm registrations and collect payments manually at launch
+•English is the launch language
+•A small team (1–3 people) will operate the admin dashboard
+•Hosting and database costs fit within free or low-cost tiers at launch
+•The preferred stack (Next.js, Tailwind, Supabase, Vercel) is acceptable to the owner
+16. Open Questions
+1.Is there existing TukkaTrivia branding (logo, colors), and are the Instagram and TikTok handles and a .com or .pk domain available?
+2.Which cafes or areas are the first launch targets, and how many events per week are expected at launch?
+3.What are the ticket price ranges, and is pricing per person, per team, or both?
+4.How will payments be collected (bank transfer, JazzCash, Easypaisa, cash at venue)?
+5.Should pending registrations hold a spot, and for how long?
+6.Who will staff the admin dashboard, and what roles do they need?
+7.Do you want a newsletter or WhatsApp broadcast channel at launch?
+8.Is there a revenue-sharing or fee model with cafes that should be explained on the partnership page?
+9.Who will provide photography, and when?
+10.Are Urdu content or right-to-left support needed soon after launch?

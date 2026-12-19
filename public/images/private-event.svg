@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Private trivia event illustration">
+  <rect width="900" height="650" fill="#0B0B0A"/>
+  <!-- Diagonal spotlight beams -->
+  <polygon points="150,0 320,0 560,650 220,650" fill="#FFC700" fill-opacity="0.14"/>
+  <polygon points="580,0 750,0 680,650 380,650" fill="#FF5A1F" fill-opacity="0.18"/>
+  <!-- Party string lights -->
+  <path d="M0 95 Q225 180 450 95 T900 95" fill="none" stroke="#F7F1E3" stroke-opacity="0.4" stroke-width="3"/>
+  <circle cx="120" cy="128" r="14" fill="#FFC700"/>
+  <circle cx="240" cy="138" r="14" fill="#FF5A1F"/>
+  <circle cx="360" cy="120" r="14" fill="#F7F1E3"/>
+  <circle cx="540" cy="120" r="14" fill="#FFC700"/>
+  <circle cx="660" cy="138" r="14" fill="#FF5A1F"/>
+  <circle cx="780" cy="128" r="14" fill="#F7F1E3"/>
+  <!-- Scoreboard banner -->
+  <g transform="translate(155 210) rotate(-3)">
+    <rect width="590" height="295" rx="20" fill="#F7F1E3" stroke="#FFC700" stroke-width="8"/>
+    <rect width="590" height="64" rx="14" fill="#FF5A1F"/>
+    <text x="295" y="42" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="26" fill="#F7F1E3" letter-spacing="4">PRIVATE SHOWDOWN</text>
+    <!-- Podium bars -->
+    <rect x="90" y="160" width="110" height="100" rx="8" fill="#0B0B0A"/>
+    <text x="145" y="218" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="38" fill="#F7F1E3">2</text>
+    <rect x="240" y="112" width="110" height="148" rx="8" fill="#FFC700" stroke="#0B0B0A" stroke-width="5"/>
+    <text x="295" y="196" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="48" fill="#0B0B0A">1</text>
+    <rect x="390" y="185" width="110" height="75" rx="8" fill="#0B0B0A"/>
+    <text x="445" y="232" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="34" fill="#FF5A1F">3</text>
+  </g>
+  <!-- Confetti -->
+  <rect x="85" y="250" width="38" height="14" rx="4" fill="#FFC700" transform="rotate(30 85 250)"/>
+  <rect x="780" y="230" width="38" height="14" rx="4" fill="#FF5A1F" transform="rotate(-28 780 230)"/>
+  <circle cx="110" cy="520" r="18" fill="#FF5A1F"/>
+  <circle cx="790" cy="495" r="22" fill="#FFC700"/>
+</svg>

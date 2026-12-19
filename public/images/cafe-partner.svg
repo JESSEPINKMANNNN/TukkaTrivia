@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Cafe partnership illustration">
+  <rect width="900" height="650" fill="#F7F1E3"/>
+  <!-- Bold awning stripes -->
+  <g>
+    <rect x="0" y="0" width="90" height="120" fill="#0B0B0A"/>
+    <rect x="90" y="0" width="90" height="120" fill="#FF5A1F"/>
+    <rect x="180" y="0" width="90" height="120" fill="#0B0B0A"/>
+    <rect x="270" y="0" width="90" height="120" fill="#FF5A1F"/>
+    <rect x="360" y="0" width="90" height="120" fill="#0B0B0A"/>
+    <rect x="450" y="0" width="90" height="120" fill="#FF5A1F"/>
+    <rect x="540" y="0" width="90" height="120" fill="#0B0B0A"/>
+    <rect x="630" y="0" width="90" height="120" fill="#FF5A1F"/>
+    <rect x="720" y="0" width="90" height="120" fill="#0B0B0A"/>
+    <rect x="810" y="0" width="90" height="120" fill="#FF5A1F"/>
+    <circle cx="45" cy="120" r="45" fill="#0B0B0A"/><circle cx="135" cy="120" r="45" fill="#FF5A1F"/>
+    <circle cx="225" cy="120" r="45" fill="#0B0B0A"/><circle cx="315" cy="120" r="45" fill="#FF5A1F"/>
+    <circle cx="405" cy="120" r="45" fill="#0B0B0A"/><circle cx="495" cy="120" r="45" fill="#FF5A1F"/>
+    <circle cx="585" cy="120" r="45" fill="#0B0B0A"/><circle cx="675" cy="120" r="45" fill="#FF5A1F"/>
+    <circle cx="765" cy="120" r="45" fill="#0B0B0A"/><circle cx="855" cy="120" r="45" fill="#FF5A1F"/>
+  </g>
+  <!-- Big golden cafe window -->
+  <rect x="110" y="210" width="680" height="360" rx="22" fill="#0B0B0A"/>
+  <rect x="132" y="232" width="636" height="316" rx="14" fill="#FFC700"/>
+  <!-- Stylized espresso cup & crowded tables silhouettes -->
+  <g transform="translate(215 290)">
+    <circle cx="70" cy="40" r="32" fill="#0B0B0A"/>
+    <path d="M18 140 C18 90 122 90 122 140 Z" fill="#0B0B0A"/>
+    <circle cx="220" cy="36" r="32" fill="#FF5A1F"/>
+    <path d="M168 140 C168 90 272 90 272 140 Z" fill="#FF5A1F"/>
+    <circle cx="395" cy="40" r="32" fill="#0B0B0A"/>
+    <path d="M343 140 C343 90 447 90 447 140 Z" fill="#0B0B0A"/>
+    <!-- Cafe table bar -->
+    <rect x="-40" y="138" width="550" height="24" rx="8" fill="#0B0B0A"/>
+    <rect x="-40" y="162" width="550" height="96" fill="#0B0B0A" fill-opacity="0.16"/>
+    <!-- Cups on table -->
+    <rect x="112" y="108" width="32" height="30" rx="5" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="4"/>
+    <rect x="282" y="108" width="32" height="30" rx="5" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="4"/>
+    <!-- Speech bubbles -->
+    <rect x="12" y="-36" width="110" height="44" rx="22" fill="#F7F1E3" stroke="#0B0B0A" stroke-width="4"/>
+    <text x="67" y="-7" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="22" fill="#0B0B0A">AHA!</text>
+    <rect x="330" y="-42" width="130" height="44" rx="22" fill="#0B0B0A"/>
+    <text x="395" y="-13" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="20" fill="#FFC700">FULL!</text>
+  </g>
+</svg>
